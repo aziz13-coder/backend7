@@ -1,0 +1,82 @@
+2025-08-15 09:02:40,792 - horary_engine.services.geolocation - INFO - TimezoneFinder initialized successfully
+2025-08-15 09:02:40,806 - horary_engine.services.geolocation - INFO - Geolocator initialized successfully
+2025-08-15 09:02:41,031 - horary_engine.services.geolocation - INFO - TimezoneFinder initialized successfully
+2025-08-15 09:02:41,042 - horary_engine.services.geolocation - INFO - Geolocator initialized successfully
+2025-08-15 09:02:41,045 - __main__ - INFO - Starting Enhanced Traditional Horary Astrology API Server v2.0.0
+2025-08-15 09:02:41,045 - __main__ - INFO - Enhanced Features: Future retrograde, directional motion, enhanced reception
+2025-08-15 09:02:41,045 - __main__ - INFO - New Capabilities: Refranation/abscission detection, enhanced solar conditions
+2025-08-15 09:02:41,045 - __main__ - INFO - Override Options: Radicality, void Moon, combustion, Saturn 7th
+2025-08-15 09:02:41,045 - __main__ - INFO - Classical Sources: Lilly, Bonatti, Ptolemy, Firmicus, Al-Biruni
+2025-08-15 09:02:41,045 - __main__ - INFO - Backward Compatibility: All existing code works unchanged
+2025-08-15 09:02:41,045 - __main__ - INFO - Running in DEVELOPMENT MODE
+2025-08-15 09:02:41,045 - __main__ - INFO - Debug mode enabled
+2025-08-15 09:02:42,431 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.0.0.4:5000
+2025-08-15 09:02:42,432 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-15 09:02:42,435 - werkzeug - INFO -  * Restarting with stat
+2025-08-15 09:02:42,970 - horary_engine.services.geolocation - INFO - TimezoneFinder initialized successfully
+2025-08-15 09:02:42,983 - horary_engine.services.geolocation - INFO - Geolocator initialized successfully
+2025-08-15 09:02:43,218 - horary_engine.services.geolocation - INFO - TimezoneFinder initialized successfully
+2025-08-15 09:02:43,229 - horary_engine.services.geolocation - INFO - Geolocator initialized successfully
+2025-08-15 09:02:43,232 - __main__ - INFO - Starting Enhanced Traditional Horary Astrology API Server v2.0.0
+2025-08-15 09:02:43,232 - __main__ - INFO - Enhanced Features: Future retrograde, directional motion, enhanced reception
+2025-08-15 09:02:43,232 - __main__ - INFO - New Capabilities: Refranation/abscission detection, enhanced solar conditions
+2025-08-15 09:02:43,232 - __main__ - INFO - Override Options: Radicality, void Moon, combustion, Saturn 7th
+2025-08-15 09:02:43,232 - __main__ - INFO - Classical Sources: Lilly, Bonatti, Ptolemy, Firmicus, Al-Biruni
+2025-08-15 09:02:43,232 - __main__ - INFO - Backward Compatibility: All existing code works unchanged
+2025-08-15 09:02:43,232 - __main__ - INFO - Running in DEVELOPMENT MODE
+2025-08-15 09:02:43,232 - __main__ - INFO - Debug mode enabled
+2025-08-15 09:02:43,242 - werkzeug - WARNING -  * Debugger is active!
+2025-08-15 09:02:43,244 - werkzeug - INFO -  * Debugger PIN: 525-184-967
+2025-08-15 09:02:46,416 - __main__ - INFO - OPTIONS /api/health - 127.0.0.1
+2025-08-15 09:02:46,417 - __main__ - INFO - Response: 200 - OPTIONS /api/health
+2025-08-15 09:02:46,418 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 09:02:46] "OPTIONS /api/health HTTP/1.1" 200 -
+2025-08-15 09:02:46,422 - __main__ - INFO - GET /api/health - 127.0.0.1
+2025-08-15 09:02:47,487 - __main__ - INFO - health completed in 1.06s
+2025-08-15 09:02:47,488 - __main__ - INFO - Response: 200 - GET /api/health
+2025-08-15 09:02:47,488 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 09:02:47] "GET /api/health HTTP/1.1" 200 -
+2025-08-15 09:04:18,707 - __main__ - INFO - OPTIONS /api/get-timezone - 127.0.0.1
+2025-08-15 09:04:18,707 - __main__ - INFO - Response: 200 - OPTIONS /api/get-timezone
+2025-08-15 09:04:18,707 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 09:04:18] "OPTIONS /api/get-timezone HTTP/1.1" 200 -
+2025-08-15 09:04:18,709 - __main__ - INFO - POST /api/get-timezone - 127.0.0.1
+2025-08-15 09:04:18,709 - __main__ - INFO - Getting timezone for location: Washington, DC, USA
+2025-08-15 09:04:19,434 - horary_engine.services.geolocation - INFO - TimezoneFinder initialized successfully
+2025-08-15 09:04:19,444 - horary_engine.services.geolocation - INFO - Geolocator initialized successfully
+2025-08-15 09:04:19,444 - horary_engine.services.geolocation - INFO - === TIMEZONE DETECTION STARTED for 38.8950368, -77.0365427 ===
+2025-08-15 09:04:19,444 - horary_engine.services.geolocation - INFO - Using TimezoneFinder library
+2025-08-15 09:04:19,445 - horary_engine.services.geolocation - INFO - TimezoneFinder raw result: America/New_York
+2025-08-15 09:04:19,445 - horary_engine.services.geolocation - INFO - Validating timezone result...
+2025-08-15 09:04:19,445 - horary_engine.services.geolocation - INFO - TIMEZONE VALIDATION: Checking America/New_York for coordinates 38.8950368, -77.0365427
+2025-08-15 09:04:19,445 - horary_engine.services.geolocation - INFO - === FINAL TIMEZONE: America/New_York (after validation) ===
+2025-08-15 09:04:19,446 - __main__ - INFO - Enhanced timezone detection successful: America/New_York for Washington, District of Columbia, United States
+2025-08-15 09:04:19,451 - __main__ - INFO - get_timezone completed in 0.74s
+2025-08-15 09:04:19,451 - __main__ - INFO - Response: 200 - POST /api/get-timezone
+2025-08-15 09:04:19,452 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 09:04:19] "POST /api/get-timezone HTTP/1.1" 200 -
+2025-08-15 09:04:58,001 - __main__ - INFO - OPTIONS /api/calculate-chart - 127.0.0.1
+2025-08-15 09:04:58,002 - __main__ - INFO - Response: 200 - OPTIONS /api/calculate-chart
+2025-08-15 09:04:58,002 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 09:04:58] "OPTIONS /api/calculate-chart HTTP/1.1" 200 -
+2025-08-15 09:04:58,005 - __main__ - INFO - POST /api/calculate-chart - 127.0.0.1
+2025-08-15 09:04:58,006 - __main__ - INFO - ENHANCED chart calculation request:
+2025-08-15 09:04:58,006 - __main__ - INFO -   Question: Will I get a job? (government position)
+2025-08-15 09:04:58,006 - __main__ - INFO -   Location: Washington, DC, USA
+2025-08-15 09:04:58,006 - __main__ - INFO -   Date: 15/05/2001
+2025-08-15 09:04:58,006 - __main__ - INFO -   Time: 10:20
+2025-08-15 09:04:58,006 - __main__ - INFO -   Timezone: America/New_York
+2025-08-15 09:04:58,006 - __main__ - INFO -   Use current time: False
+2025-08-15 09:04:58,432 - horary_engine.services.geolocation - INFO - Successfully parsed datetime '15/05/2001 10:20' using format '%d/%m/%Y %H:%M'
+2025-08-15 09:04:58,433 - horary_engine.services.geolocation - INFO - Parsed date: 2001-05-15 10:20:00 using format: %d/%m/%Y %H:%M
+2025-08-15 09:04:58,442 - horary_engine.engine - INFO - Calculating chart for:
+2025-08-15 09:04:58,442 - horary_engine.engine - INFO -   Local time: 2001-05-15 10:20:00-04:00 (America/New_York)
+2025-08-15 09:04:58,443 - horary_engine.engine - INFO -   UTC time: 2001-05-15 14:20:00+00:00
+2025-08-15 09:04:58,443 - horary_engine.engine - INFO -   Julian Day (UT): 2452045.097222222
+2025-08-15 09:04:58,443 - horary_engine.engine - INFO -   Location: Washington, District of Columbia, United States (38.8950, -77.0365)
+2025-08-15 09:04:58,446 - __main__ - INFO - ENHANCED chart calculation completed in 0.44 seconds
+2025-08-15 09:04:58,446 - __main__ - INFO - ENHANCED chart calculation successful - Judgment: YES (Confidence: 68%)
+2025-08-15 09:04:58,446 - __main__ - INFO - Enhanced solar factors: Combusted: Saturn
+2025-08-15 09:04:58,446 - __main__ - INFO - Combusted planets detected: 1
+2025-08-15 09:04:58,446 - __main__ - INFO - Perfection type: direct
+2025-08-15 09:04:58,446 - __main__ - INFO - calculate_chart completed in 0.44s
+2025-08-15 09:04:58,446 - __main__ - INFO - Response: 200 - POST /api/calculate-chart
+2025-08-15 09:04:58,447 - werkzeug - INFO - 127.0.0.1 - - [15/Aug/2025 09:04:58] "POST /api/calculate-chart HTTP/1.1" 200 -
